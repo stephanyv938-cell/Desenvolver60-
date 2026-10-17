@@ -5,6 +5,11 @@
 package com.mycompany.desenvolver60;
 
 import java.awt.Color;
+import java.sql.Connection;
+import java.sql.PreparedStatement;
+import java.sql.ResultSet;
+import java.sql.SQLException;
+import javax.swing.JOptionPane;
 
 /**
  *
@@ -232,7 +237,64 @@ public class EntrarConta extends javax.swing.JFrame {
     }//GEN-LAST:event_SenhaLActionPerformed
 
     private void cadastroBntActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_cadastroBntActionPerformed
-       
+        String email = EmailL.getText().trim();
+    String senha = new String(SenhaL.getPassword());
+
+    if (email.isEmpty() || senha.isEmpty()) {
+        JOptionPane.showMessageDialog(
+            this,
+            "Preencha o e-mail e a senha."
+        );
+        return;
+    }
+
+    String sql = "SELECT id, verificado FROM dadosCadastro "
+               + "WHERE email = ? AND senha = ?";
+
+    try (
+        Connection conexao = Conexao.conectar();
+        PreparedStatement stmt = conexao.prepareStatement(sql)
+    ) {
+
+        stmt.setString(1, email);
+        stmt.setString(2, senha);
+
+        try (ResultSet resultado = stmt.executeQuery()) {
+
+            if (!resultado.next()) {
+                JOptionPane.showMessageDialog(
+                    this,
+                    "E-mail ou senha incorretos."
+                );
+                return;
+            }
+
+            if (!resultado.getBoolean("verificado")) {
+                JOptionPane.showMessageDialog(
+                    this,
+                    "Seu e-mail ainda não foi verificado."
+                );
+                return;
+            }
+
+            int idUsuario = resultado.getInt("id");
+
+            SessaoUsuario.iniciarSessao(idUsuario);
+
+            this.dispose();
+            Modulos janela = new Modulos();
+            janela.setVisible(true);
+        }
+
+    } catch (SQLException e) {
+
+        JOptionPane.showMessageDialog(
+            this,
+            "Erro ao acessar o banco de dados: " + e.getMessage()
+        );
+
+        e.printStackTrace();
+    }
         
     }//GEN-LAST:event_cadastroBntActionPerformed
 

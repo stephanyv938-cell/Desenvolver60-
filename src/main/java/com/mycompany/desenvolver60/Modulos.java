@@ -2,7 +2,7 @@
 package com.mycompany.desenvolver60;
 
 import java.awt.Color;
-import com.mycompany.desenvolver60.modulos.Modulo1;
+import com.mycompany.desenvolver60.modulo1.Modulo1;
 
 public class Modulos extends javax.swing.JFrame {
     

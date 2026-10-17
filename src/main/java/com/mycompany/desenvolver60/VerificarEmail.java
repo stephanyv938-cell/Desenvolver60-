@@ -86,7 +86,7 @@ public class VerificarEmail extends javax.swing.JFrame {
         jLabel1 = new javax.swing.JLabel();
         labelE = new javax.swing.JLabel();
         txtCodigo = new javax.swing.JTextField();
-        cadastroBnt = new com.mycompany.desenvolver60.RoundedButton();
+        JbtnVerificar = new com.mycompany.desenvolver60.RoundedButton();
 
         setDefaultCloseOperation(javax.swing.WindowConstants.EXIT_ON_CLOSE);
 
@@ -101,20 +101,20 @@ public class VerificarEmail extends javax.swing.JFrame {
         txtCodigo.setBorder(javax.swing.BorderFactory.createTitledBorder("Código"));
         txtCodigo.addActionListener(this::txtCodigoActionPerformed);
 
-        cadastroBnt.setBackground(new java.awt.Color(246, 211, 71));
-        cadastroBnt.setBorder(null);
-        cadastroBnt.setForeground(new java.awt.Color(20, 82, 84));
-        cadastroBnt.setText("Verificar");
-        cadastroBnt.setToolTipText("Clique aqui para iniciar as atividades");
-        cadastroBnt.setBorderPainted(true);
-        cadastroBnt.setDebugGraphicsOptions(javax.swing.DebugGraphics.NONE_OPTION);
-        cadastroBnt.setFont(new java.awt.Font("Segoe UI", 1, 18)); // NOI18N
-        cadastroBnt.addMouseListener(new java.awt.event.MouseAdapter() {
+        JbtnVerificar.setBackground(new java.awt.Color(246, 211, 71));
+        JbtnVerificar.setBorder(null);
+        JbtnVerificar.setForeground(new java.awt.Color(20, 82, 84));
+        JbtnVerificar.setText("Verificar");
+        JbtnVerificar.setToolTipText("Clique aqui para iniciar as atividades");
+        JbtnVerificar.setBorderPainted(true);
+        JbtnVerificar.setDebugGraphicsOptions(javax.swing.DebugGraphics.NONE_OPTION);
+        JbtnVerificar.setFont(new java.awt.Font("Segoe UI", 1, 18)); // NOI18N
+        JbtnVerificar.addMouseListener(new java.awt.event.MouseAdapter() {
             public void mouseClicked(java.awt.event.MouseEvent evt) {
-                cadastroBntMouseClicked(evt);
+                JbtnVerificarMouseClicked(evt);
             }
         });
-        cadastroBnt.addActionListener(this::cadastroBntActionPerformed);
+        JbtnVerificar.addActionListener(this::JbtnVerificarActionPerformed);
 
         javax.swing.GroupLayout roundedPanel1Layout = new javax.swing.GroupLayout(roundedPanel1);
         roundedPanel1.setLayout(roundedPanel1Layout);
@@ -134,7 +134,7 @@ public class VerificarEmail extends javax.swing.JFrame {
                 .addContainerGap())
             .addGroup(roundedPanel1Layout.createSequentialGroup()
                 .addGap(117, 117, 117)
-                .addComponent(cadastroBnt, javax.swing.GroupLayout.PREFERRED_SIZE, 135, javax.swing.GroupLayout.PREFERRED_SIZE)
+                .addComponent(JbtnVerificar, javax.swing.GroupLayout.PREFERRED_SIZE, 135, javax.swing.GroupLayout.PREFERRED_SIZE)
                 .addContainerGap(javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE))
         );
         roundedPanel1Layout.setVerticalGroup(
@@ -147,7 +147,7 @@ public class VerificarEmail extends javax.swing.JFrame {
                 .addGap(33, 33, 33)
                 .addComponent(txtCodigo, javax.swing.GroupLayout.PREFERRED_SIZE, 50, javax.swing.GroupLayout.PREFERRED_SIZE)
                 .addGap(18, 18, 18)
-                .addComponent(cadastroBnt, javax.swing.GroupLayout.PREFERRED_SIZE, 52, javax.swing.GroupLayout.PREFERRED_SIZE)
+                .addComponent(JbtnVerificar, javax.swing.GroupLayout.PREFERRED_SIZE, 52, javax.swing.GroupLayout.PREFERRED_SIZE)
                 .addContainerGap(104, Short.MAX_VALUE))
         );
 
@@ -212,35 +212,41 @@ public class VerificarEmail extends javax.swing.JFrame {
         // TODO add your handling code here:
     }//GEN-LAST:event_txtCodigoActionPerformed
 
-    private void cadastroBntMouseClicked(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_cadastroBntMouseClicked
+    private void JbtnVerificarMouseClicked(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_JbtnVerificarMouseClicked
 
-    }//GEN-LAST:event_cadastroBntMouseClicked
+    }//GEN-LAST:event_JbtnVerificarMouseClicked
 
-    private void cadastroBntActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_cadastroBntActionPerformed
-    String codigo = CodigoVerificacao.gerarCodigo();
+    private void JbtnVerificarActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_JbtnVerificarActionPerformed
+      String codigoDigitado = txtCodigo.getText().trim();
 
-    try {
+    if (codigoDigitado.isEmpty()) {
+        JOptionPane.showMessageDialog(
+            this,
+            "Digite o código de verificação."
+        );
+        return;
+    }
 
-        EnviarEmail.enviarCodigo(email, codigo);
+    if (codigoDigitado.equals(codigoCorreto)) {
 
-        VerificarEmail janela = new VerificarEmail(
-                nome,
-                email,
-                senha, codigo);
+        if (cadastrarUsuario()) {
 
-        janela.setVisible(true);
-        this.dispose();
+            JOptionPane.showMessageDialog(
+                this,
+                "E-mail verificado e cadastro realizado com sucesso!"
+            );
 
-    } catch (Exception e) {
+            this.dispose();
+        }
 
-        e.printStackTrace();
+    } else {
 
         JOptionPane.showMessageDialog(
-                this,
-                "Não foi possível enviar o código de verificação."
+            this,
+            "Código incorreto! Verifique o e-mail e tente novamente."
         );
     }
-    }//GEN-LAST:event_cadastroBntActionPerformed
+    }//GEN-LAST:event_JbtnVerificarActionPerformed
     
 
     
@@ -248,10 +254,10 @@ public class VerificarEmail extends javax.swing.JFrame {
 }
 
     // Variables declaration - do not modify//GEN-BEGIN:variables
-    private com.mycompany.desenvolver60.RoundedButton cadastroBnt;
+    private com.mycompany.desenvolver60.RoundedButton JbtnVerificar;
     private javax.swing.JLabel jLabel1;
     private javax.swing.JLabel labelE;
-    private RoundedPanel roundedPanel1;
+    private com.mycompany.desenvolver60.RoundedPanel roundedPanel1;
     private javax.swing.JTextField txtCodigo;
     // End of variables declaration//GEN-END:variables
 }
