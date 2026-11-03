@@ -4,10 +4,6 @@
  */
 package com.mycompany.desenvolver60;
 
-/**
- *
- * @author steph
- */
 public class SessaoUsuario {
      private static Integer idUsuario = null;
 

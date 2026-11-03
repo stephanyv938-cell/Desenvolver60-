@@ -3,6 +3,12 @@ package com.mycompany.desenvolver60;
 
 import java.awt.Color;
 import com.mycompany.desenvolver60.modulo1.Modulo1;
+import com.mycompany.desenvolver60.modulo3.modulo3_1;
+import com.mycompany.desenvolver60.modulo5.Modulo5_1;
+import com.mycompany.desenvolver60.modulos.modulo2.Modulos2_1;
+import com.mycompany.desenvolver60.modulos.modulo4.Modulo4_1;
+import com.mycompany.desenvolver60.modulos.modulo4x2.Modulo4x2_1;
+
 
 public class Modulos extends javax.swing.JFrame {
     
@@ -28,8 +34,19 @@ public class Modulos extends javax.swing.JFrame {
         labelFI.setText("<html><b>FICAMOS FELIZES POR TER VOCÊ AQUI!</b></html>");
         labelFF.setText("<html><b> ESTA APLICAÇÃO FOI FEITA PARA </b><b>AJUDAR VOCÊ A USAR A</b><b>TECNOLOGIA DE FORMA SIMPLES, NO </b><b>SEU TEMPO E SEM MEDO DE ERRAR.</b></html>");
         labelVa.setText("<html><b>VAMOS CAMINHAR JUNTOS,</b> <b>PASSO A PASSO, PARA QUE</b><b>VOCÊ SE SINTA CADA VEZ</b><b>MAIS CONFIANTE E SEGURO(A) NO MUNDO DIGITAL.</b></html>");
-        btnM1.setFont(FonteUtil.carregarFonte("LeagueSpartan-VariableFont_wght.ttf", 16f));
-        btnM1.setText("<html><b>MÓDULO: CADASTRO EM SISTEMAS</b></html>");
+        btnM6.setFont(FonteUtil.carregarFonte("LeagueSpartan-VariableFont_wght.ttf", 16f));
+        btnM6.setText("<html><b>MÓDULO 1: CADASTRO EM SISTEMAS</b></html>");
+        btnM3.setFont(FonteUtil.carregarFonte("LeagueSpartan-VariableFont_wght.ttf", 16f));
+        btnM3.setText("<html><b>MÓDULO 2: WHATSAPP</b></html>");
+        btnM4.setFont(FonteUtil.carregarFonte("LeagueSpartan-VariableFont_wght.ttf", 16f));
+        btnM4.setText("<html><b>MÓDULO 3: NAVEGAÇÃO DA INTERNET</b></html>");
+        btnM7.setFont(FonteUtil.carregarFonte("LeagueSpartan-VariableFont_wght.ttf", 16f));
+        btnM7.setText("<html><b>MÓDULO 4: RECONHECENDO AMEAÇAS</b></html>");
+        btnM2.setFont(FonteUtil.carregarFonte("LeagueSpartan-VariableFont_wght.ttf", 16f));
+        btnM2.setText("<html><b>MÓDULO 4.2: PROTEGENDO SEUS DADOS</b></html>");
+        btnM5.setFont(FonteUtil.carregarFonte("LeagueSpartan-VariableFont_wght.ttf", 16f));
+        btnM5.setText("<html><b>MÓDULO 5: APLICATIVOS</b></html>");
+        
     }
 
     /**
@@ -52,13 +69,14 @@ public class Modulos extends javax.swing.JFrame {
         labelFI = new javax.swing.JLabel();
         jScrollPane1 = new javax.swing.JScrollPane();
         jPanel1 = new javax.swing.JPanel();
-        btnM1 = new com.mycompany.desenvolver60.RoundedButton();
         btnM2 = new com.mycompany.desenvolver60.RoundedButton();
-        btnM5 = new com.mycompany.desenvolver60.RoundedButton();
         btnM6 = new com.mycompany.desenvolver60.RoundedButton();
+        btnM3 = new com.mycompany.desenvolver60.RoundedButton();
+        btnM4 = new com.mycompany.desenvolver60.RoundedButton();
+        btnM7 = new com.mycompany.desenvolver60.RoundedButton();
+        btnM5 = new com.mycompany.desenvolver60.RoundedButton();
 
         setDefaultCloseOperation(javax.swing.WindowConstants.EXIT_ON_CLOSE);
-        setPreferredSize(new java.awt.Dimension(549, 765));
         getContentPane().setLayout(new org.netbeans.lib.awtextra.AbsoluteLayout());
 
         jPanel2.setBackground(new java.awt.Color(106, 195, 198));
@@ -136,33 +154,47 @@ public class Modulos extends javax.swing.JFrame {
         jPanel1.setPreferredSize(new java.awt.Dimension(550, 700));
         jPanel1.setLayout(new org.netbeans.lib.awtextra.AbsoluteLayout());
 
-        btnM1.setBackground(new java.awt.Color(246, 211, 71));
-        btnM1.setForeground(new java.awt.Color(20, 82, 84));
-        btnM1.setText("MÓDULO: USO BÁSICOS EM APLICAÇÕES");
-        btnM1.setFont(new java.awt.Font("Segoe UI", 1, 12)); // NOI18N
-        btnM1.addActionListener(this::btnM1ActionPerformed);
-        jPanel1.add(btnM1, new org.netbeans.lib.awtextra.AbsoluteConstraints(50, 260, 345, 34));
-
         btnM2.setBackground(new java.awt.Color(246, 211, 71));
         btnM2.setForeground(new java.awt.Color(20, 82, 84));
         btnM2.setText("MÓDULO: CADASTRO EM SISTEMAS");
         btnM2.setFont(new java.awt.Font("Segoe UI", 1, 12)); // NOI18N
         btnM2.addActionListener(this::btnM2ActionPerformed);
-        jPanel1.add(btnM2, new org.netbeans.lib.awtextra.AbsoluteConstraints(50, 110, 360, 40));
-
-        btnM5.setBackground(new java.awt.Color(246, 211, 71));
-        btnM5.setForeground(new java.awt.Color(20, 82, 84));
-        btnM5.setText("MÓDULO: USO BÁSICOS EM APLICAÇÕES");
-        btnM5.setFont(new java.awt.Font("Segoe UI", 1, 12)); // NOI18N
-        btnM5.addActionListener(this::btnM5ActionPerformed);
-        jPanel1.add(btnM5, new org.netbeans.lib.awtextra.AbsoluteConstraints(50, 210, 345, 34));
+        jPanel1.add(btnM2, new org.netbeans.lib.awtextra.AbsoluteConstraints(50, 280, 360, 40));
 
         btnM6.setBackground(new java.awt.Color(246, 211, 71));
         btnM6.setForeground(new java.awt.Color(20, 82, 84));
         btnM6.setText("MÓDULO: CADASTRO EM SISTEMAS");
         btnM6.setFont(new java.awt.Font("Segoe UI", 1, 12)); // NOI18N
         btnM6.addActionListener(this::btnM6ActionPerformed);
-        jPanel1.add(btnM6, new org.netbeans.lib.awtextra.AbsoluteConstraints(50, 50, 360, 40));
+        jPanel1.add(btnM6, new org.netbeans.lib.awtextra.AbsoluteConstraints(50, 80, 360, 40));
+
+        btnM3.setBackground(new java.awt.Color(246, 211, 71));
+        btnM3.setForeground(new java.awt.Color(20, 82, 84));
+        btnM3.setText("MÓDULO: CADASTRO EM SISTEMAS");
+        btnM3.setFont(new java.awt.Font("Segoe UI", 1, 12)); // NOI18N
+        btnM3.addActionListener(this::btnM3ActionPerformed);
+        jPanel1.add(btnM3, new org.netbeans.lib.awtextra.AbsoluteConstraints(50, 130, 360, 40));
+
+        btnM4.setBackground(new java.awt.Color(246, 211, 71));
+        btnM4.setForeground(new java.awt.Color(20, 82, 84));
+        btnM4.setText("MÓDULO: CADASTRO EM SISTEMAS");
+        btnM4.setFont(new java.awt.Font("Segoe UI", 1, 12)); // NOI18N
+        btnM4.addActionListener(this::btnM4ActionPerformed);
+        jPanel1.add(btnM4, new org.netbeans.lib.awtextra.AbsoluteConstraints(50, 180, 360, 40));
+
+        btnM7.setBackground(new java.awt.Color(246, 211, 71));
+        btnM7.setForeground(new java.awt.Color(20, 82, 84));
+        btnM7.setText("MÓDULO: CADASTRO EM SISTEMAS");
+        btnM7.setFont(new java.awt.Font("Segoe UI", 1, 12)); // NOI18N
+        btnM7.addActionListener(this::btnM7ActionPerformed);
+        jPanel1.add(btnM7, new org.netbeans.lib.awtextra.AbsoluteConstraints(50, 230, 360, 40));
+
+        btnM5.setBackground(new java.awt.Color(246, 211, 71));
+        btnM5.setForeground(new java.awt.Color(20, 82, 84));
+        btnM5.setText("MÓDULO: CADASTRO EM SISTEMAS");
+        btnM5.setFont(new java.awt.Font("Segoe UI", 1, 12)); // NOI18N
+        btnM5.addActionListener(this::btnM5ActionPerformed);
+        jPanel1.add(btnM5, new org.netbeans.lib.awtextra.AbsoluteConstraints(50, 330, 360, 40));
 
         jScrollPane1.setViewportView(jPanel1);
 
@@ -179,23 +211,41 @@ public class Modulos extends javax.swing.JFrame {
         
     }//GEN-LAST:event_btnAudioActionPerformed
 
-    private void btnM5ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnM5ActionPerformed
-        // TODO add your handling code here:
-    }//GEN-LAST:event_btnM5ActionPerformed
-
     private void btnM2ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnM2ActionPerformed
-        // TODO add your handling code here:
+        this.dispose();
+        Modulo4x2_1 janela = new Modulo4x2_1();
+        janela.setVisible(true);
     }//GEN-LAST:event_btnM2ActionPerformed
-
-    private void btnM1ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnM1ActionPerformed
-        // TODO add your handling code here:
-    }//GEN-LAST:event_btnM1ActionPerformed
 
     private void btnM6ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnM6ActionPerformed
        setVisible(false);
        Modulo1 janela = new Modulo1();
        janela.setVisible(true);
     }//GEN-LAST:event_btnM6ActionPerformed
+
+    private void btnM3ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnM3ActionPerformed
+       this.dispose();
+       Modulos2_1 janela = new Modulos2_1();
+       janela.setVisible(true);
+    }//GEN-LAST:event_btnM3ActionPerformed
+
+    private void btnM4ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnM4ActionPerformed
+        this.dispose();
+        modulo3_1 janela = new modulo3_1();
+        janela.setVisible(true);
+    }//GEN-LAST:event_btnM4ActionPerformed
+
+    private void btnM7ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnM7ActionPerformed
+        this.dispose();
+        Modulo4_1 janela = new Modulo4_1();
+        janela.setVisible(true);
+    }//GEN-LAST:event_btnM7ActionPerformed
+
+    private void btnM5ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnM5ActionPerformed
+       this.dispose();
+        Modulo5_1 janela = new Modulo5_1();
+        janela.setVisible(true);
+    }//GEN-LAST:event_btnM5ActionPerformed
 
     /**
      * @param args the command line arguments
@@ -224,10 +274,12 @@ public class Modulos extends javax.swing.JFrame {
 
     // Variables declaration - do not modify//GEN-BEGIN:variables
     private javax.swing.JButton btnAudio;
-    private com.mycompany.desenvolver60.RoundedButton btnM1;
     private com.mycompany.desenvolver60.RoundedButton btnM2;
+    private com.mycompany.desenvolver60.RoundedButton btnM3;
+    private com.mycompany.desenvolver60.RoundedButton btnM4;
     private com.mycompany.desenvolver60.RoundedButton btnM5;
     private com.mycompany.desenvolver60.RoundedButton btnM6;
+    private com.mycompany.desenvolver60.RoundedButton btnM7;
     private javax.swing.JButton btnMenu;
     private javax.swing.JLabel jLabel3;
     private javax.swing.JPanel jPanel1;
