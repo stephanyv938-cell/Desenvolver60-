@@ -17,7 +17,7 @@ public class Janela1 extends javax.swing.JFrame {
     private javax.swing.JPopupMenu menuPrincipal;
     private static final java.util.logging.Logger logger = java.util.logging.Logger.getLogger(Janela1.class.getName());
 
-    //ler a tela
+  
     private void falar(String texto) {
 
         if (falando) {
@@ -111,11 +111,11 @@ public class Janela1 extends javax.swing.JFrame {
         btnAjuda.setAlignmentX(java.awt.Component.CENTER_ALIGNMENT);
         btnSair.setAlignmentX(java.awt.Component.CENTER_ALIGNMENT);
 
-        // Deixa INÍCIO destacado
+        //destacar o selecionado :0
         btnInicio.setEnabled(false);
         btnInicio.setBackground(new java.awt.Color(246, 211, 71));
         btnInicio.setForeground(new java.awt.Color(20, 82, 84));
-        btnInicio.setContentAreaFilled(true);
+        btnInicio.setContentAreaFilled(false);
         btnInicio.setOpaque(true);
         btnInicio.setBorderPainted(false);
 
@@ -150,18 +150,15 @@ public class Janela1 extends javax.swing.JFrame {
 
         painelMenu.add(btnSair);
 
-        // Ações
         btnInicio.addActionListener(e -> {
             menuPrincipal.setVisible(false);
         });
 
         btnAtividades.addActionListener(e -> {
             menuPrincipal.setVisible(false);
-
-            javax.swing.JOptionPane.showMessageDialog(
-                    this,
-                    "A tela de atividades será criada depois."
-            );
+            this.dispose();
+            Modulos janela = new Modulos();
+            janela.setVisible(true);
         });
 
         btnAjuda.addActionListener(e -> {
