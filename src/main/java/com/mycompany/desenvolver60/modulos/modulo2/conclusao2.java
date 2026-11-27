@@ -5,9 +5,11 @@
 package com.mycompany.desenvolver60.modulos.modulo2;
 
 import com.mycompany.desenvolver60.Modulos;
+import com.mycompany.desenvolver60.ProgressoDAO;
+import com.mycompany.desenvolver60.TelaBase;
 import java.awt.Color;
 
-public class conclusao2 extends javax.swing.JFrame {
+public class conclusao2 extends TelaBase{
     
     private static final java.util.logging.Logger logger = java.util.logging.Logger.getLogger(conclusao2.class.getName());
 
@@ -50,8 +52,9 @@ public class conclusao2 extends javax.swing.JFrame {
     }// </editor-fold>//GEN-END:initComponents
 
     private void JbtnProx2_9ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_JbtnProx2_9ActionPerformed
+        registrarConclusaoModulo(2);
         setVisible(false);
-        Modulos janela = new Modulos ();
+        Modulos janela = new Modulos();
         janela.setVisible(true);
     }//GEN-LAST:event_JbtnProx2_9ActionPerformed
 

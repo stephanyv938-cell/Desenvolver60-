@@ -2,9 +2,10 @@
 package com.mycompany.desenvolver60;
 
 import java.awt.Color;
-import com.mycompany.desenvolver60.modulo1.Modulo1;
+import com.mycompany.desenvolver60.*;
 import com.mycompany.desenvolver60.modulo3.modulo3_1;
 import com.mycompany.desenvolver60.modulo5.Modulo5_1;
+import com.mycompany.desenvolver60.modulos.modulo1.Modulo1;
 import com.mycompany.desenvolver60.modulos.modulo2.Modulos2_1;
 import com.mycompany.desenvolver60.modulos.modulo4.Modulo4_1;
 import com.mycompany.desenvolver60.modulos.modulo4x2.Modulo4x2_1;
@@ -106,10 +107,9 @@ public class Modulos extends javax.swing.JFrame {
         btnAjuda.addActionListener(e -> {
             menuPrincipal.setVisible(false);
 
-            javax.swing.JOptionPane.showMessageDialog(
-                    this,
-                    "Aqui ficará a área de ajuda."
-            );
+            this.dispose();
+            Ajuda janela = new Ajuda();
+            janela.setVisible(true);
         });
 
         btnSair.addActionListener(e -> {
@@ -214,7 +214,6 @@ public class Modulos extends javax.swing.JFrame {
         jPanel2 = new javax.swing.JPanel();
         jLabel3 = new javax.swing.JLabel();
         btnMenu = new javax.swing.JButton();
-        btnAudio = new javax.swing.JButton();
         labelBV = new javax.swing.JLabel();
         labelFF = new javax.swing.JLabel();
         labelVa = new javax.swing.JLabel();
@@ -242,16 +241,6 @@ public class Modulos extends javax.swing.JFrame {
         btnMenu.setFocusPainted(false);
         btnMenu.addActionListener(this::btnMenuActionPerformed);
 
-        btnAudio.setBackground(new java.awt.Color(0, 204, 204));
-        btnAudio.setIcon(new javax.swing.ImageIcon(getClass().getResource("/images/select_to_speak_24dp_FFFFFF_FILL0_wght400_GRAD0_opsz24.png"))); // NOI18N
-        btnAudio.setToolTipText("Ler a página");
-        btnAudio.setBorder(null);
-        btnAudio.setBorderPainted(false);
-        btnAudio.setContentAreaFilled(false);
-        btnAudio.setCursor(new java.awt.Cursor(java.awt.Cursor.HAND_CURSOR));
-        btnAudio.setFocusPainted(false);
-        btnAudio.addActionListener(this::btnAudioActionPerformed);
-
         javax.swing.GroupLayout jPanel2Layout = new javax.swing.GroupLayout(jPanel2);
         jPanel2.setLayout(jPanel2Layout);
         jPanel2Layout.setHorizontalGroup(
@@ -263,22 +252,16 @@ public class Modulos extends javax.swing.JFrame {
             .addGroup(javax.swing.GroupLayout.Alignment.TRAILING, jPanel2Layout.createSequentialGroup()
                 .addGap(20, 20, 20)
                 .addComponent(btnMenu, javax.swing.GroupLayout.PREFERRED_SIZE, 53, javax.swing.GroupLayout.PREFERRED_SIZE)
-                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
-                .addComponent(btnAudio, javax.swing.GroupLayout.PREFERRED_SIZE, 54, javax.swing.GroupLayout.PREFERRED_SIZE)
-                .addGap(28, 28, 28))
+                .addGap(28, 476, Short.MAX_VALUE))
         );
         jPanel2Layout.setVerticalGroup(
             jPanel2Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
             .addGroup(jPanel2Layout.createSequentialGroup()
                 .addGap(14, 14, 14)
-                .addGroup(jPanel2Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-                    .addComponent(btnAudio, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
-                    .addGroup(jPanel2Layout.createSequentialGroup()
-                        .addGroup(jPanel2Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.TRAILING)
-                            .addComponent(btnMenu, javax.swing.GroupLayout.PREFERRED_SIZE, 57, javax.swing.GroupLayout.PREFERRED_SIZE)
-                            .addComponent(jLabel3))
-                        .addGap(0, 0, Short.MAX_VALUE)))
-                .addContainerGap())
+                .addGroup(jPanel2Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.TRAILING)
+                    .addComponent(btnMenu, javax.swing.GroupLayout.PREFERRED_SIZE, 57, javax.swing.GroupLayout.PREFERRED_SIZE)
+                    .addComponent(jLabel3))
+                .addContainerGap(javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE))
         );
 
         getContentPane().add(jPanel2, new org.netbeans.lib.awtextra.AbsoluteConstraints(0, 0, 549, -1));
@@ -363,10 +346,6 @@ public class Modulos extends javax.swing.JFrame {
         );
     }//GEN-LAST:event_btnMenuActionPerformed
 
-    private void btnAudioActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnAudioActionPerformed
-        
-    }//GEN-LAST:event_btnAudioActionPerformed
-
     private void btnM2ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnM2ActionPerformed
         this.dispose();
         Modulo4x2_1 janela = new Modulo4x2_1();
@@ -429,7 +408,6 @@ public class Modulos extends javax.swing.JFrame {
     }
 
     // Variables declaration - do not modify//GEN-BEGIN:variables
-    private javax.swing.JButton btnAudio;
     private com.mycompany.desenvolver60.RoundedButton btnM2;
     private com.mycompany.desenvolver60.RoundedButton btnM3;
     private com.mycompany.desenvolver60.RoundedButton btnM4;

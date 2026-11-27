@@ -4,13 +4,13 @@
  */
 package com.mycompany.desenvolver60.modulo3;
 
+import com.mycompany.desenvolver60.TelaBase;
 import java.awt.Color;
-
 /**
  *
  * @author steph
  */
-public class modulo3_18 extends javax.swing.JFrame {
+public class modulo3_18 extends TelaBase{
     
     private static final java.util.logging.Logger logger = java.util.logging.Logger.getLogger(modulo3_18.class.getName());
 
@@ -60,13 +60,13 @@ public class modulo3_18 extends javax.swing.JFrame {
     }// </editor-fold>//GEN-END:initComponents
 
     private void JbtnProx3_18ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_JbtnProx3_18ActionPerformed
-        setVisible(false);
+        this.setVisible(false);
         modulo3_19 janela = new modulo3_19();
         janela.setVisible(true);
     }//GEN-LAST:event_JbtnProx3_18ActionPerformed
 
     private void JbtnAnt3_18ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_JbtnAnt3_18ActionPerformed
-        setVisible(false);
+        this.setVisible(false);
         modulo3_17 janela = new modulo3_17();
         janela.setVisible(true);
     }//GEN-LAST:event_JbtnAnt3_18ActionPerformed

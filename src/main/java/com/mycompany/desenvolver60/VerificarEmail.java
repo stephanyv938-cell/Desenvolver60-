@@ -35,6 +35,8 @@ public class VerificarEmail extends javax.swing.JFrame {
         getContentPane().setBackground(
                 new Color(244, 232, 184)
         );
+        
+        roundedPanel1.setBackground(new Color(0,204,204));
     }
     
     private boolean cadastrarUsuario(){
@@ -196,9 +198,7 @@ public class VerificarEmail extends javax.swing.JFrame {
                     this,
                     "E-mail verificado com sucesso!"
             );
-
-            //  colocaremos aqui o cadastro no banco.
-
+            
         } else {
 
             JOptionPane.showMessageDialog(
@@ -237,6 +237,8 @@ public class VerificarEmail extends javax.swing.JFrame {
             );
 
             this.dispose();
+            Janela1 janela = new Janela1();
+            janela.setVisible(true);
         }
 
     } else {

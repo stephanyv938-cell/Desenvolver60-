@@ -5,13 +5,14 @@
 package com.mycompany.desenvolver60.modulos.modulo2;
 
 import com.mycompany.desenvolver60.Modulos;
+import com.mycompany.desenvolver60.TelaBase;
 import java.awt.Color;
 
 /**
  *
  * @author steph
  */
-public class Modulos2_1 extends javax.swing.JFrame {
+public class Modulos2_1 extends TelaBase {
     
     private static final java.util.logging.Logger logger = java.util.logging.Logger.getLogger(Modulos2_1.class.getName());
 
@@ -61,9 +62,7 @@ public class Modulos2_1 extends javax.swing.JFrame {
     }// </editor-fold>//GEN-END:initComponents
 
     private void JbtnProx2_1ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_JbtnProx2_1ActionPerformed
-       setVisible(false);
-        Modulos2_2 janela = new Modulos2_2();
-        janela.setVisible(true);
+       ocultarEAbrir(new Modulos2_2());
     }//GEN-LAST:event_JbtnProx2_1ActionPerformed
 
     private void JbtnAnt2_1ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_JbtnAnt2_1ActionPerformed

@@ -34,26 +34,26 @@ public class Modulo4x2_6 extends javax.swing.JFrame {
     // <editor-fold defaultstate="collapsed" desc="Generated Code">//GEN-BEGIN:initComponents
     private void initComponents() {
 
-        JbtnProx2_6 = new javax.swing.JButton();
-        JbtnAnt4x2_6 = new javax.swing.JButton();
+        JbtnAnt2_6 = new javax.swing.JButton();
+        JbtnProx4x2_6 = new javax.swing.JButton();
         jLabel1 = new javax.swing.JLabel();
 
         setDefaultCloseOperation(javax.swing.WindowConstants.EXIT_ON_CLOSE);
         getContentPane().setLayout(new org.netbeans.lib.awtextra.AbsoluteLayout());
 
-        JbtnProx2_6.setBackground(new java.awt.Color(242, 242, 242));
-        JbtnProx2_6.setBorder(null);
-        JbtnProx2_6.setBorderPainted(false);
-        JbtnProx2_6.setContentAreaFilled(false);
-        JbtnProx2_6.addActionListener(this::JbtnProx2_6ActionPerformed);
-        getContentPane().add(JbtnProx2_6, new org.netbeans.lib.awtextra.AbsoluteConstraints(20, 10, 40, 60));
+        JbtnAnt2_6.setBackground(new java.awt.Color(242, 242, 242));
+        JbtnAnt2_6.setBorder(null);
+        JbtnAnt2_6.setBorderPainted(false);
+        JbtnAnt2_6.setContentAreaFilled(false);
+        JbtnAnt2_6.addActionListener(this::JbtnAnt2_6ActionPerformed);
+        getContentPane().add(JbtnAnt2_6, new org.netbeans.lib.awtextra.AbsoluteConstraints(20, 10, 40, 60));
 
-        JbtnAnt4x2_6.setBackground(new java.awt.Color(242, 242, 242));
-        JbtnAnt4x2_6.setBorder(null);
-        JbtnAnt4x2_6.setBorderPainted(false);
-        JbtnAnt4x2_6.setContentAreaFilled(false);
-        JbtnAnt4x2_6.addActionListener(this::JbtnAnt4x2_6ActionPerformed);
-        getContentPane().add(JbtnAnt4x2_6, new org.netbeans.lib.awtextra.AbsoluteConstraints(90, 680, 380, 60));
+        JbtnProx4x2_6.setBackground(new java.awt.Color(242, 242, 242));
+        JbtnProx4x2_6.setBorder(null);
+        JbtnProx4x2_6.setBorderPainted(false);
+        JbtnProx4x2_6.setContentAreaFilled(false);
+        JbtnProx4x2_6.addActionListener(this::JbtnProx4x2_6ActionPerformed);
+        getContentPane().add(JbtnProx4x2_6, new org.netbeans.lib.awtextra.AbsoluteConstraints(90, 680, 380, 60));
 
         jLabel1.setIcon(new javax.swing.ImageIcon(getClass().getResource("/images/modulo4x2/64.png"))); // NOI18N
         jLabel1.setText("jLabel1");
@@ -62,17 +62,17 @@ public class Modulo4x2_6 extends javax.swing.JFrame {
         pack();
     }// </editor-fold>//GEN-END:initComponents
 
-    private void JbtnAnt4x2_6ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_JbtnAnt4x2_6ActionPerformed
-        setVisible(false);
-        Modulo4x2_5 janela = new Modulo4x2_5();
-        janela.setVisible(true);
-    }//GEN-LAST:event_JbtnAnt4x2_6ActionPerformed
-
-    private void JbtnProx2_6ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_JbtnProx2_6ActionPerformed
+    private void JbtnProx4x2_6ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_JbtnProx4x2_6ActionPerformed
         setVisible(false);
         Modulo4x2_7 janela = new Modulo4x2_7();
         janela.setVisible(true);
-    }//GEN-LAST:event_JbtnProx2_6ActionPerformed
+    }//GEN-LAST:event_JbtnProx4x2_6ActionPerformed
+
+    private void JbtnAnt2_6ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_JbtnAnt2_6ActionPerformed
+        setVisible(false);
+        Modulo4x2_5 janela = new Modulo4x2_5();
+        janela.setVisible(true);
+    }//GEN-LAST:event_JbtnAnt2_6ActionPerformed
 
     /**
      * @param args the command line arguments
@@ -100,8 +100,8 @@ public class Modulo4x2_6 extends javax.swing.JFrame {
     }
 
     // Variables declaration - do not modify//GEN-BEGIN:variables
-    private javax.swing.JButton JbtnAnt4x2_6;
-    private javax.swing.JButton JbtnProx2_6;
+    private javax.swing.JButton JbtnAnt2_6;
+    private javax.swing.JButton JbtnProx4x2_6;
     private javax.swing.JLabel jLabel1;
     // End of variables declaration//GEN-END:variables
 }

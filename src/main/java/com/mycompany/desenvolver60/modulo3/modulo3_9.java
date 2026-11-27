@@ -63,6 +63,8 @@ public class modulo3_9 extends javax.swing.JFrame {
         setVisible(false);
         modulo3_8 janela = new modulo3_8();
         janela.setVisible(true);
+        
+        
     }//GEN-LAST:event_JbtnAnt3_9ActionPerformed
 
     private void JbtnProx3_9ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_JbtnProx3_9ActionPerformed

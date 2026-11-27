@@ -164,10 +164,9 @@ public class Janela1 extends javax.swing.JFrame {
         btnAjuda.addActionListener(e -> {
             menuPrincipal.setVisible(false);
 
-            javax.swing.JOptionPane.showMessageDialog(
-                    this,
-                    "Aqui ficará a área de ajuda."
-            );
+           this.dispose();
+           Ajuda janela = new Ajuda();
+           janela.setVisible(true);
         });
 
         btnSair.addActionListener(e -> {

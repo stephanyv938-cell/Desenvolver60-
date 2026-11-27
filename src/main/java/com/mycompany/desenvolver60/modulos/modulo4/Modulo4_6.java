@@ -11,7 +11,7 @@ import com.mycompany.desenvolver60.*;
  *
  * @author steph
  */
-public class Modulo4_6 extends javax.swing.JFrame {
+public class Modulo4_6 extends TelaBase {
     
     private static final java.util.logging.Logger logger = java.util.logging.Logger.getLogger(Modulo4_6.class.getName());
 
@@ -56,9 +56,11 @@ public class Modulo4_6 extends javax.swing.JFrame {
     }// </editor-fold>//GEN-END:initComponents
 
     private void JbtnProx4_6ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_JbtnProx4_6ActionPerformed
-        setVisible(false);
-        Modulos janela = new Modulos();
-        janela.setVisible(true);
+    
+            registrarConclusaoModulo(4);
+            setVisible(false);
+            Modulos janela = new Modulos();
+            janela.setVisible(true);
     }//GEN-LAST:event_JbtnProx4_6ActionPerformed
 
     /**

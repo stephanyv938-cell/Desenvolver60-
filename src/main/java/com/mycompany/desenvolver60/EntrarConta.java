@@ -19,13 +19,168 @@ public class EntrarConta extends javax.swing.JFrame {
     
     private static final java.util.logging.Logger logger = java.util.logging.Logger.getLogger(EntrarConta.class.getName());
     private boolean senhaVisivel = false;
-    /**
-     * Creates new form EntrarConta
-     */
+    private javax.swing.JPopupMenu menuPrincipal;
+   
+        private void criarMenu() {
+
+        menuPrincipal = new javax.swing.JPopupMenu();
+        menuPrincipal.setBorder(null);
+
+        javax.swing.JPanel painelMenu = new javax.swing.JPanel();
+
+        painelMenu.setBackground(new java.awt.Color(94, 164, 166));
+        painelMenu.setPreferredSize(new java.awt.Dimension(230, 330));
+        painelMenu.setMinimumSize(new java.awt.Dimension(230, 330));
+        painelMenu.setMaximumSize(new java.awt.Dimension(230, 330));
+        menuPrincipal.setPreferredSize(new java.awt.Dimension(230, 330));
+
+        painelMenu.setLayout(
+                new javax.swing.BoxLayout(
+                        painelMenu,
+                        javax.swing.BoxLayout.Y_AXIS
+                )
+        );
+
+        javax.swing.JButton btnInicio
+                = criarBotaoMenu("INÍCIO");
+
+        javax.swing.JButton btnAtividades
+                = criarBotaoMenu("ATIVIDADES");
+
+        javax.swing.JButton btnAjuda
+                = criarBotaoMenu("AJUDA");
+
+        javax.swing.JButton btnSair
+                = criarBotaoMenu("SAIR");
+
+        btnInicio.setAlignmentX(java.awt.Component.CENTER_ALIGNMENT);
+        btnAtividades.setAlignmentX(java.awt.Component.CENTER_ALIGNMENT);
+        btnAjuda.setAlignmentX(java.awt.Component.CENTER_ALIGNMENT);
+        btnSair.setAlignmentX(java.awt.Component.CENTER_ALIGNMENT);
+
+        //destacar o selecionado :0
+        btnInicio.setForeground(new java.awt.Color(20, 82, 84));
+        btnInicio.setContentAreaFilled(false);
+        btnInicio.setOpaque(true);
+        btnInicio.setBorderPainted(false);
+
+        btnInicio.setBorder(
+                javax.swing.BorderFactory.createLineBorder(
+                        new java.awt.Color(246, 211, 71),
+                        3,
+                        true
+                )
+        );
+
+        painelMenu.add(javax.swing.Box.createVerticalStrut(35));
+
+        painelMenu.add(btnInicio);
+        painelMenu.add(javax.swing.Box.createVerticalStrut(12));
+
+        painelMenu.add(btnAtividades);
+        painelMenu.add(javax.swing.Box.createVerticalStrut(12));
+
+        painelMenu.add(btnAjuda);
+        painelMenu.add(javax.swing.Box.createVerticalStrut(15));
+
+        javax.swing.JSeparator separador
+                = new javax.swing.JSeparator();
+
+        separador.setMaximumSize(
+                new java.awt.Dimension(190, 3)
+        );
+
+        painelMenu.add(separador);
+        painelMenu.add(javax.swing.Box.createVerticalStrut(15));
+
+        painelMenu.add(btnSair);
+
+        btnInicio.addActionListener(e -> {
+            menuPrincipal.setVisible(false);
+            this.dispose();
+            Janela1 janela = new Janela1();
+            janela.setVisible(true);
+        });
+   
+        btnAtividades.addActionListener(e -> {
+            menuPrincipal.setVisible(false);
+            this.dispose();
+            Modulos janela = new Modulos();
+            janela.setVisible(true);
+        });
+
+        btnAjuda.addActionListener(e -> {
+            menuPrincipal.setVisible(false);
+
+            this.dispose();
+            Ajuda janela = new Ajuda();
+            janela.setVisible(true);
+        });
+
+        btnSair.addActionListener(e -> {
+
+            int resposta
+                    = javax.swing.JOptionPane.showConfirmDialog(
+                            this,
+                            "Deseja realmente sair do aplicativo?",
+                            "Sair",
+                            javax.swing.JOptionPane.YES_NO_OPTION
+                    );
+
+            if (resposta == javax.swing.JOptionPane.YES_OPTION) {
+                System.exit(0);
+            }
+        });
+
+        menuPrincipal.add(painelMenu);
+    }
+
+    private javax.swing.JButton criarBotaoMenu(String texto) {
+
+        javax.swing.JButton botaoMenu
+                = new javax.swing.JButton(texto);
+
+        botaoMenu.setMaximumSize(
+                new java.awt.Dimension(190, 48)
+        );
+
+        botaoMenu.setPreferredSize(
+                new java.awt.Dimension(190, 48)
+        );
+
+        botaoMenu.setFont(
+                new java.awt.Font(
+                        "Times New Roman",
+                        java.awt.Font.BOLD,
+                        22
+                )
+        );
+
+        botaoMenu.setForeground(java.awt.Color.WHITE);
+
+        botaoMenu.setBackground(
+                new java.awt.Color(94, 164, 166)
+        );
+
+        botaoMenu.setBorderPainted(false);
+        botaoMenu.setFocusPainted(false);
+        botaoMenu.setContentAreaFilled(false);
+
+        botaoMenu.setCursor(
+                java.awt.Cursor.getPredefinedCursor(
+                        java.awt.Cursor.HAND_CURSOR
+                )
+        );
+
+        return botaoMenu;
+    }
+    
     public EntrarConta() {
         initComponents();
         setResizable(false);
         setLocationRelativeTo(null);
+        
+        criarMenu();
         
         getContentPane().setBackground(new Color(244, 232, 184));
     }
@@ -214,7 +369,11 @@ public class EntrarConta extends javax.swing.JFrame {
     }// </editor-fold>//GEN-END:initComponents
 
     private void btnMenuActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnMenuActionPerformed
-
+        menuPrincipal.show(
+                btnMenu,
+                0,
+                btnMenu.getHeight()
+        );
     }//GEN-LAST:event_btnMenuActionPerformed
 
     private void btnVerSenhaActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnVerSenhaActionPerformed
